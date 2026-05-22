@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Your Result</h1>
+
+<h2>BMI: {{ bmi }}</h2>
+
+<h2>Recommendation:</h2>
+
+<p>{{ result }}</p>
+
+<a href="/">Go Back</a>
+
+</div>
+
+</body>
+</html>
